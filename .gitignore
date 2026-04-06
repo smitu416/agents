@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (secrets)
+.env
+
+# Agent system runtime data
+data/
+workspace/
+
+# Test artifacts
+.pytest_cache/
+/tmp/pytest_report.json
+.mypy_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store

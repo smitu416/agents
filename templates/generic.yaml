@@ -1,0 +1,22 @@
+# Template: Generic
+# Use for: any project type not covered by other templates
+
+name: generic
+language: python
+test_runner: pytest
+
+guidance: |
+  Create a clean, well-structured project appropriate for the requirements.
+
+  General principles:
+  - Separate concerns: keep logic, I/O, and configuration in separate modules
+  - Make the code testable by avoiding global state and side effects in core logic
+  - Handle errors gracefully with specific exception types
+  - Write tests that verify actual behavior, not implementation details
+
+  Testing requirements:
+  - Cover happy paths, edge cases, and error conditions
+  - Use the appropriate test framework for the language
+  - Tests must pass before marking work complete
+
+  The plan agent will determine the optimal structure based on requirements.

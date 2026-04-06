@@ -1,0 +1,33 @@
+# Template: Web API
+# Use for: REST APIs, Flask/FastAPI backends, microservices
+
+name: web_api
+language: python
+test_runner: pytest
+
+guidance: |
+  Structure the project as a Flask or FastAPI application:
+  - app/__init__.py — application factory
+  - app/routes/ — route blueprints
+  - app/models/ — data models (dataclasses or SQLAlchemy)
+  - app/services/ — business logic (separated from routes)
+  - tests/ — pytest with test client
+
+  Code standards:
+  - Input validation at all API boundaries
+  - Return consistent JSON error responses: {error: str, status: int}
+  - No raw SQL — use ORM or parameterized queries
+  - All secrets via environment variables, never hardcoded
+
+  Testing requirements:
+  - Test every endpoint: success, invalid input, not found
+  - Use Flask test client or TestClient (FastAPI)
+  - Test authentication/authorization separately
+
+  Common task breakdown:
+  1. Plan: Create spec and task breakdown
+  2. CodeGen: Data models and database setup
+  3. CodeGen: Core business logic (services)
+  4. CodeGen: API routes and validation
+  5. CodeGen: Tests for all endpoints
+  6. Inspection: Full review + test run

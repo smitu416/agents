@@ -1,0 +1,31 @@
+# Template: CLI Tool
+# Use for: command-line tools, scripts, automation utilities
+
+name: cli_tool
+language: python
+test_runner: pytest
+
+guidance: |
+  Structure the project as a Typer or argparse CLI:
+  - {tool_name}/__init__.py
+  - {tool_name}/cli.py — CLI entry point (Typer commands)
+  - {tool_name}/core.py — business logic (separate from CLI)
+  - tests/ — pytest tests for core logic and CLI commands
+
+  Code standards:
+  - Separate CLI parsing from business logic for testability
+  - Provide helpful --help text for all commands
+  - Exit codes: 0 for success, non-zero for errors
+  - Print human-readable output; support --json flag for machine output
+
+  Testing requirements:
+  - Use typer.testing.CliRunner or subprocess to test CLI commands
+  - Test core logic independently of CLI
+  - Test error cases and invalid input
+
+  Common task breakdown:
+  1. Plan: Create spec and task breakdown
+  2. CodeGen: Core logic module
+  3. CodeGen: CLI commands and argument parsing
+  4. CodeGen: Tests (core + CLI)
+  5. Inspection: Review + test run

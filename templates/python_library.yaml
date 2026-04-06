@@ -1,0 +1,33 @@
+# Template: Python Library
+# Use for: reusable Python packages, modules, utility libraries
+
+name: python_library
+language: python
+test_runner: pytest
+
+guidance: |
+  Structure the project as a proper Python package:
+  - src/{package_name}/__init__.py — public API exports
+  - src/{package_name}/core.py — main logic
+  - tests/test_core.py — pytest tests
+  - setup.py or pyproject.toml — package metadata
+  - README.md — usage documentation
+
+  Code standards:
+  - Use type hints throughout
+  - Docstrings for all public functions and classes
+  - Follow PEP8 (line length ≤ 88, black-compatible)
+  - No global state; use dependency injection
+
+  Testing requirements:
+  - Test happy paths, boundary values, and error cases
+  - Use pytest fixtures for shared setup
+  - Aim for >80% coverage
+
+  Common task breakdown:
+  1. Plan: Create spec and task breakdown
+  2. CodeGen: Core data models and logic
+  3. Inspection: Review + pytest
+  4. CodeGen: Public API and __init__.py
+  5. CodeGen: Tests for edge cases
+  6. Inspection: Final review
